@@ -1,3 +1,4 @@
+import Link from "next/link";
 import ScreenshotGallery from "@/components/ScreenshotGallery";
 
 export default function Home() {
