@@ -89,7 +89,21 @@ export default function HomeEn() {
         </div>
       </section>
 
-      {/* Screenshots */}
+      {/* Video */}
+      <section className="py-16 border-t border-border/50">
+        <div className="max-w-4xl mx-auto px-6">
+          <h2 className="text-3xl font-bold mb-6 text-center">See it in action</h2>
+          <div className="relative w-full aspect-video rounded-2xl overflow-hidden border border-border">
+            <iframe
+              className="absolute inset-0 w-full h-full"
+              src="https://www.youtube.com/embed/_bveCIeBaE4"
+              title="SubVox — demo"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            />
+          </div>
+        </div>
+      </section>
       <section className="py-20 border-t border-border/50">
         <div className="max-w-6xl mx-auto px-6">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Interface</h2>
