@@ -22,7 +22,7 @@ export default function HomeEn() {
           <div className="mt-10 flex flex-wrap gap-4">
             <a
               id="download"
-              href="https://github.com/user-attachments/files/35417540/SubVox-Setup-1.7.0.1.zip"
+              href="https://github.com/Ronxol-Maggot/subvox-web/releases/download/1.17.0.1/SubVox-Setup-1.7.0.1.exe"
               className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white px-8 py-4 rounded-full font-medium text-lg transition"
             >
               Download SubVox
