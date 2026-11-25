@@ -1,4 +1,4 @@
-import Link from "next/link";
+import ScreenshotGallery from "@/components/ScreenshotGallery";
 
 export default function Home() {
   return (
@@ -93,24 +93,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-6">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Интерфейс</h2>
           <p className="text-foreground/60 mb-10">Тёмная тема с неоновыми акцентами. Всё настраивается.</p>
-          <div className="grid md:grid-cols-2 gap-6">
-            <div className="bg-card border border-border rounded-2xl overflow-hidden">
-              <img src="/screenshots/Screenshot_2.jpg" alt="Язык и голос" className="w-full" />
-              <div className="p-4 text-sm">Язык и голос</div>
-            </div>
-            <div className="bg-card border border-border rounded-2xl overflow-hidden">
-              <img src="/screenshots/Screenshot_1.jpg" alt="Субтитры" className="w-full" />
-              <div className="p-4 text-sm">Настройка субтитров</div>
-            </div>
-            <div className="bg-card border border-border rounded-2xl overflow-hidden">
-              <img src="/screenshots/Screenshot_3.jpg" alt="Звук и микрофон" className="w-full" />
-              <div className="p-4 text-sm">Звук и микрофон</div>
-            </div>
-            <div className="bg-card border border-border rounded-2xl overflow-hidden">
-              <img src="/screenshots/Screenshot_4.jpg" alt="Производительность" className="w-full" />
-              <div className="p-4 text-sm">Производительность</div>
-            </div>
-          </div>
+          <ScreenshotGallery />
         </div>
       </section>
       <section className="py-16 border-t border-border/50">

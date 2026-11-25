@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ScreenshotGallery from "@/components/ScreenshotGallery";
 
 export default function HomeEn() {
   return (
@@ -93,24 +94,7 @@ export default function HomeEn() {
         <div className="max-w-6xl mx-auto px-6">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Interface</h2>
           <p className="text-foreground/60 mb-10">Dark theme with neon accents. Everything is customizable.</p>
-          <div className="grid md:grid-cols-2 gap-6">
-            <div className="bg-card border border-border rounded-2xl overflow-hidden">
-              <img src="/screenshots/Screenshot_2.jpg" alt="Language and Voice" className="w-full" />
-              <div className="p-4 text-sm">Language and Voice</div>
-            </div>
-            <div className="bg-card border border-border rounded-2xl overflow-hidden">
-              <img src="/screenshots/Screenshot_1.jpg" alt="Subtitles" className="w-full" />
-              <div className="p-4 text-sm">Subtitles settings</div>
-            </div>
-            <div className="bg-card border border-border rounded-2xl overflow-hidden">
-              <img src="/screenshots/Screenshot_3.jpg" alt="Sound and Microphone" className="w-full" />
-              <div className="p-4 text-sm">Sound and Microphone</div>
-            </div>
-            <div className="bg-card border border-border rounded-2xl overflow-hidden">
-              <img src="/screenshots/Screenshot_4.jpg" alt="Performance" className="w-full" />
-              <div className="p-4 text-sm">Performance</div>
-            </div>
-          </div>
+          <ScreenshotGallery />
         </div>
       </section>
 
