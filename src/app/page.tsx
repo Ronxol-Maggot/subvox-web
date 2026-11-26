@@ -1,5 +1,6 @@
 import Link from "next/link";
 import ScreenshotGallery from "@/components/ScreenshotGallery";
+import DownloadButton from "@/components/DownloadButton";
 
 export default function Home() {
   return (
