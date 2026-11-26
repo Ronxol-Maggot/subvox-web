@@ -21,13 +21,9 @@ export default function Home() {
             Говоришь по-русски — тиммейты слышат английский. Слышишь английский — читаешь русские субтитры.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
-            <a
-              id="download"
-              href="https://github.com/Ronxol-Maggot/subvox-web/releases/download/1.17.0.1/SubVox-Setup-1.7.0.1.exe"
-              className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white px-8 py-4 rounded-full font-medium text-lg transition"
-            >
+            <DownloadButton className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white px-8 py-4 rounded-full font-medium text-lg transition">
               Скачать SubVox
-            </a>
+            </DownloadButton>
             <Link
               href="/#how"
               className="px-8 py-4 rounded-full border border-border hover:bg-card transition"
