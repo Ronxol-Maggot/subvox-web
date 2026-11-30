@@ -10,10 +10,7 @@ export default function Home() {
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-purple-900/20 via-transparent to-orange-900/10" />
         <div className="max-w-6xl mx-auto px-6 pt-24 pb-20 relative">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-border text-xs mb-6">
-            <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-            v1.7.0.1 · Бесплатно
-          </div>
+          <VersionBadge lang="ru" />
           <h1 className="text-5xl md:text-7xl font-bold tracking-tight leading-[1.05]">
             Говори на своём.<br />
             <span className="gradient-text">Игра понимает.</span>
