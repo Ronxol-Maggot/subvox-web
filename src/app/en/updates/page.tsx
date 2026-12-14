@@ -4,7 +4,7 @@ export default function UpdatesEn() {
       <h1 className="text-4xl font-bold mb-8">Updates</h1>
       <div className="space-y-8">
         <div className="border-l-2 border-accent pl-6">
-          <div className="text-sm text-accent">v1.7.0.1 · November 2026</div>
+          <div className="text-sm text-accent">v1.11 · December 2026</div>
           <h2 className="text-xl font-semibold mt-1">Current version</h2>
           <ul className="mt-3 list-disc list-inside text-foreground/80 space-y-1">
             <li>Stable two-way translation</li>

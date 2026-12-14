@@ -4,7 +4,7 @@ export default function About() {
       <h1 className="text-4xl font-bold mb-6">О программе</h1>
       <div className="prose prose-invert max-w-none space-y-4 text-foreground/80">
         <p>
-          <strong>SubVox v1.7.0.1</strong> — голосовой переводчик для игрового чата.
+          <strong>SubVox v1.11</strong> — голосовой переводчик для игрового чата.
         </p>
         <p>
           © 2026 FanFaraon<br />

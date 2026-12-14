@@ -4,7 +4,7 @@ export default function AboutEn() {
       <h1 className="text-4xl font-bold mb-6">About</h1>
       <div className="prose prose-invert max-w-none space-y-4 text-foreground/80">
         <p>
-          <strong>SubVox v1.7.0.1</strong> — voice translator for game chat.
+          <strong>SubVox v1.11</strong> — voice translator for game chat.
         </p>
         <p>
           © 2026 FanFaraon<br />

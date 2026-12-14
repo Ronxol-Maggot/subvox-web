@@ -2,10 +2,22 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
 
 export default function Footer() {
   const pathname = usePathname();
   const isEn = pathname.startsWith("/en");
+  const [version, setVersion] = useState("...");
+
+  useEffect(() => {
+    fetch("https://api.github.com/repos/Ronxol-Maggot/subvox-web/releases/latest")
+      .then((res) => res.ok ? res.json() : Promise.reject())
+      .then((data) => {
+        const tag = (data.tag_name || "").replace(/^v/i, "");
+        setVersion(tag || "latest");
+      })
+      .catch(() => setVersion("latest"));
+  }, []);
 
   return (
     <footer className="border-t border-border/50 mt-20">
@@ -16,7 +28,7 @@ export default function Footer() {
             <p className="mt-1">
               {isEn ? "Voice translator for game chat" : "Голосовой переводчик для игрового чата"}
             </p>
-            <p className="mt-2 text-xs">© 2026 FanFaraon · by FanFaraon · v1.7.0.1</p>
+            <p className="mt-2 text-xs">© 2026 FanFaraon · by FanFaraon · v{version}</p>
           </div>
           <div className="flex gap-8">
             <div>
