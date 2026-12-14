@@ -1,0 +1,24 @@
+import { getPostBySlug, getPosts } from "@/lib/posts";
+import { notFound } from "next/navigation";
+import Link from "next/link";
+
+export async function generateStaticParams() {
+  const posts = getPosts("ru");
+  return posts.map((post) => ({ slug: post.slug }));
+}
+
+export default function PostPage({ params }: { params: { slug: string } }) {
+  const post = getPostBySlug(params.slug);
+  if (!post || post.lang !== "ru") notFound();
+
+  return (
+    <div className="max-w-3xl mx-auto px-6 py-16">
+      <Link href="/blog" className="text-sm text-accent hover:underline">← Назад к блогу</Link>
+      <div className="text-sm text-foreground/50 mt-6">{post.date}</div>
+      <h1 className="text-4xl font-bold mt-2 mb-8">{post.title}</h1>
+      <div className="prose prose-invert max-w-none whitespace-pre-wrap text-foreground/80 leading-relaxed">
+        {post.content}
+      </div>
+    </div>
+  );
+}
