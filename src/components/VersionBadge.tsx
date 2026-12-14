@@ -13,7 +13,6 @@ export default function VersionBadge({ lang = "ru" }: { lang?: "ru" | "en" }) {
       })
       .then((data) => {
         const tag = data.tag_name || data.name || "";
-        // убираем возможный префикс v
         const clean = tag.replace(/^v/i, "");
         setVersion(clean || "latest");
       })
